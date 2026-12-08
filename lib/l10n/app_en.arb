@@ -1,0 +1,128 @@
+{
+  "@@locale": "en",
+  "appTitle": "TVBox Player",
+  "navCatalog": "Catalog",
+  "navSearch": "Search",
+  "navLibrary": "Library",
+  "navSettings": "Settings",
+  "catalogTitle": "Catalog",
+  "catalogSubtitle": "Select a tracker or browse trending releases",
+  "catalogContinueWatching": "Continue watching",
+  "catalogPopular": "Popular releases",
+  "catalogActiveTracker": "Active tracker",
+  "catalogNoTrackerSelected": "No tracker selected",
+  "searchTitle": "Search",
+  "searchHint": "Search movies, series, torrents...",
+  "searchScopeCurrent": "Current tracker",
+  "searchScopeAll": "All enabled trackers",
+  "searchEmptyPrompt": "Enter a title to search across configured trackers.",
+  "libraryTitle": "Library",
+  "libraryFavorites": "Favorites",
+  "libraryHistory": "Watch history",
+  "libraryEmpty": "Your favorites and watch history will appear here.",
+  "settingsTitle": "Settings",
+  "settingsCategoryTrackers": "Trackers",
+  "settingsCategoryNetwork": "Network & Torrent",
+  "settingsCategoryCache": "Cache & Memory",
+  "settingsCategoryPlayer": "Video Player",
+  "settingsCategoryInterface": "Interface & Language",
+  "settingsCategoryDiagnostics": "Diagnostics & About",
+  "settingsLanguage": "Application language",
+  "settingsLanguageSystem": "System default",
+  "settingsLanguageRu": "Русский",
+  "settingsLanguageEn": "English",
+  "settingsUiMode": "Layout mode",
+  "settingsUiModeAuto": "Auto",
+  "settingsUiModeTv": "TV / D-pad",
+  "settingsUiModeMobile": "Mobile / Desktop",
+  "settingsEngineMode": "Torrent engine",
+  "settingsEngineEmbedded": "Built-in engine",
+  "settingsEngineTorrServer": "External TorrServer",
+  "settingsTorrServerUrl": "TorrServer URL",
+  "settingsDownloadLimit": "Download speed limit",
+  "settingsUploadLimit": "Upload speed limit",
+  "settingsUnlimited": "Unlimited",
+  "settingsMaxConnections": "Max peer connections",
+  "settingsCacheLimit": "Max cache size",
+  "settingsAutoClearCache": "Clear cache after closing player",
+  "settingsHwDecoding": "Hardware video decoding",
+  "settingsDefaultAudioLang": "Preferred audio language",
+  "settingsDefaultSubLang": "Preferred subtitle language",
+  "settingsSubtitleOff": "Off",
+  "settingsAppVersion": "Version",
+  "speedKbps": "{value} KB/s",
+  "@speedKbps": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "speedMbps": "{value} Mbps",
+  "@speedMbps": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "sizeMb": "{value} MB",
+  "@sizeMb": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "statusComingSoon": "Module initialized — implementation coming in next milestone.",
+  "catalogLatest": "Latest releases",
+  "catalogMovies": "Movies",
+  "catalogSeries": "Series",
+  "trackerNoResults": "No releases found.",
+  "trackerLoadError": "Could not load data from the trackers.",
+  "retryAction": "Retry",
+  "settingsSaveError": "Could not save settings.",
+  "searchRecent": "Recent searches",
+  "searchHistorySaveError": "Could not save the query to history.",
+  "searchSortSeeders": "By seeders",
+  "searchSortSize": "By size",
+  "searchSortDate": "By date",
+  "searchSortQuality": "By quality",
+  "detailsReleases": "Releases",
+  "detailsSize": "{size} MiB",
+  "detailsSeeders": "Seeders: {count}",
+  "@detailsSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "@detailsSeeders": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "trackerAddTorznab": "Add Torznab tracker",
+  "trackerEditTorznab": "Edit Torznab tracker",
+  "trackerName": "Tracker name",
+  "trackerEndpoint": "Torznab endpoint URL",
+  "trackerMirrors": "Mirror URLs (one per line)",
+  "trackerApiKey": "API key",
+  "trackerKeepApiKey": "Enter the key again if adding a new URL",
+  "trackerRequiredField": "Enter a name.",
+  "trackerInvalidEndpoint": "Enter an HTTP or HTTPS URL with the API key in its own field.",
+  "saveAction": "Save",
+  "playbackChooseFile": "Choose a video file",
+  "playbackPreparing": "Preparing stream",
+  "playbackNoVideoFiles": "This release has no video files.",
+  "playbackStartError": "Could not prepare this release. Check the source and streaming engine settings.",
+  "playbackPlayerError": "The player could not open this video.",
+  "playbackStopError": "Could not finish cleaning up the stream.",
+  "settingsInvalidTorrServerUrl": "Enter an HTTP or HTTPS server address.",
+  "settingsTestTorrServer": "Test TorrServer connection",
+  "settingsTorrServerReachable": "TorrServer is reachable.",
+  "settingsTorrServerUnreachable": "Could not connect to TorrServer."
+}

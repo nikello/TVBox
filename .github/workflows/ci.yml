@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  analyze_and_test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: native/torrent_engine/go.mod
+          cache-dependency-path: native/torrent_engine/go.sum
+
+      - name: Test native torrent engine
+        run: go test -tags=disable_libutp ./...
+        working-directory: native/torrent_engine
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Generate localizations & Drift code
+        run: |
+          flutter gen-l10n
+          dart run build_runner build
+
+      - name: Verify formatting
+        run: dart format --output=none --set-exit-if-changed hook lib test
+
+      - name: Analyze project
+        run: flutter analyze --fatal-infos
+
+      - name: Run tests
+        run: flutter test

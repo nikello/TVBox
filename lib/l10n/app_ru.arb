@@ -1,0 +1,128 @@
+{
+  "@@locale": "ru",
+  "appTitle": "TVBox Player",
+  "navCatalog": "Каталог",
+  "navSearch": "Поиск",
+  "navLibrary": "Библиотека",
+  "navSettings": "Настройки",
+  "catalogTitle": "Каталог",
+  "catalogSubtitle": "Выберите трекер или откройте популярные раздачи",
+  "catalogContinueWatching": "Продолжить просмотр",
+  "catalogPopular": "Популярные раздачи",
+  "catalogActiveTracker": "Активный трекер",
+  "catalogNoTrackerSelected": "Трекер не выбран",
+  "searchTitle": "Поиск",
+  "searchHint": "Поиск фильмов, сериалов, раздач...",
+  "searchScopeCurrent": "Текущий трекер",
+  "searchScopeAll": "Все включённые трекеры",
+  "searchEmptyPrompt": "Введите название для поиска по подключённым трекерам.",
+  "libraryTitle": "Библиотека",
+  "libraryFavorites": "Избранное",
+  "libraryHistory": "История просмотров",
+  "libraryEmpty": "Здесь появятся избранные фильмы и история просмотров.",
+  "settingsTitle": "Настройки",
+  "settingsCategoryTrackers": "Трекеры",
+  "settingsCategoryNetwork": "Сеть и торрент",
+  "settingsCategoryCache": "Кэш и память",
+  "settingsCategoryPlayer": "Видеоплеер",
+  "settingsCategoryInterface": "Интерфейс и язык",
+  "settingsCategoryDiagnostics": "Диагностика и о приложении",
+  "settingsLanguage": "Язык приложения",
+  "settingsLanguageSystem": "Системный",
+  "settingsLanguageRu": "Русский",
+  "settingsLanguageEn": "English",
+  "settingsUiMode": "Режим раскладки",
+  "settingsUiModeAuto": "Авто",
+  "settingsUiModeTv": "TV / Пульт",
+  "settingsUiModeMobile": "Смартфон / Десктоп",
+  "settingsEngineMode": "Торрент-движок",
+  "settingsEngineEmbedded": "Встроенный движок",
+  "settingsEngineTorrServer": "Внешний TorrServer",
+  "settingsTorrServerUrl": "Адрес TorrServer",
+  "settingsDownloadLimit": "Лимит скорости загрузки",
+  "settingsUploadLimit": "Лимит скорости отдачи",
+  "settingsUnlimited": "Без ограничений",
+  "settingsMaxConnections": "Лимит пиров / соединений",
+  "settingsCacheLimit": "Максимальный размер кэша",
+  "settingsAutoClearCache": "Очищать кэш после закрытия плеера",
+  "settingsHwDecoding": "Аппаратное декодирование видео",
+  "settingsDefaultAudioLang": "Предпочитаемый язык аудио",
+  "settingsDefaultSubLang": "Субтитры по умолчанию",
+  "settingsSubtitleOff": "Выкл",
+  "settingsAppVersion": "Версия",
+  "speedKbps": "{value} КБ/с",
+  "@speedKbps": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "speedMbps": "{value} Мбит/с",
+  "@speedMbps": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "sizeMb": "{value} МБ",
+  "@sizeMb": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "statusComingSoon": "Модуль инициализирован — реализация запланирована на следующем этапе.",
+  "catalogLatest": "Новинки",
+  "catalogMovies": "Фильмы",
+  "catalogSeries": "Сериалы",
+  "trackerNoResults": "Раздачи не найдены.",
+  "trackerLoadError": "Не удалось загрузить данные трекеров.",
+  "retryAction": "Повторить",
+  "settingsSaveError": "Не удалось сохранить настройки.",
+  "searchRecent": "Недавние запросы",
+  "searchHistorySaveError": "Не удалось сохранить запрос в истории.",
+  "searchSortSeeders": "По числу сидов",
+  "searchSortSize": "По размеру",
+  "searchSortDate": "По дате",
+  "searchSortQuality": "По качеству",
+  "detailsReleases": "Раздачи",
+  "detailsSize": "{size} МиБ",
+  "detailsSeeders": "Сиды: {count}",
+  "@detailsSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "@detailsSeeders": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "trackerAddTorznab": "Добавить Torznab-трекер",
+  "trackerEditTorznab": "Изменить Torznab-трекер",
+  "trackerName": "Название трекера",
+  "trackerEndpoint": "URL эндпоинта Torznab",
+  "trackerMirrors": "URL зеркал (по одному на строку)",
+  "trackerApiKey": "Ключ API",
+  "trackerKeepApiKey": "При добавлении нового URL введите ключ заново",
+  "trackerRequiredField": "Введите название.",
+  "trackerInvalidEndpoint": "Введите URL с HTTP или HTTPS. Для ключа API используйте отдельное поле.",
+  "saveAction": "Сохранить",
+  "playbackChooseFile": "Выберите видеофайл",
+  "playbackPreparing": "Подготовка потока",
+  "playbackNoVideoFiles": "В этой раздаче нет видеофайлов.",
+  "playbackStartError": "Не удалось подготовить раздачу. Проверьте источник и настройки движка.",
+  "playbackPlayerError": "Плеер не смог открыть видео.",
+  "playbackStopError": "Не удалось завершить очистку потока.",
+  "settingsInvalidTorrServerUrl": "Введите адрес сервера по HTTP или HTTPS.",
+  "settingsTestTorrServer": "Проверить подключение к TorrServer",
+  "settingsTorrServerReachable": "TorrServer доступен.",
+  "settingsTorrServerUnreachable": "Не удалось подключиться к TorrServer."
+}
